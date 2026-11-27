@@ -49,8 +49,9 @@ OSMTracker muestra una pantalla de botones. Nosotros hicimos un juego de botones
 5. En la lista, toque **accesibilidad plaza real** → **Descargar**.
 6. Vuelva a **Disposición de los botones** y **marque «accesibilidad plaza real»**.
 
-📷 *[Captura 1: pantalla de configuración del repositorio]*
-📷 *[Captura 2: lista de disposiciones con «accesibilidad plaza real»]*
+![Lista de disposiciones para descargar](img/disposiciones.jpg)
+
+![Descargar la disposición «accesibilidad plaza real»](img/descargar_disposicion.jpg)
 
 ---
 
@@ -102,7 +103,7 @@ Arriba de cada página hay tres botones:
 
 Cuando termine, toque el menú **⋮** → **Detener y guardar**.
 
-📷 *[Captura 3: pantalla de botones durante el mapeo]*
+![Pantalla de botones durante el mapeo](img/botones.jpg)
 
 ---
 
@@ -126,8 +127,8 @@ Cuando termine, toque el menú **⋮** → **Detener y guardar**.
 5. En **Mensaje del commit** escriba algo corto, por ejemplo: «Recorrido entrada principal – María».
 6. Toque **Commit**. ¡Listo! La app envía un archivo `.zip` con su recorrido, fotos y audios.
 
-📷 *[Captura 4: menú al mantener presionada la traza]*
-📷 *[Captura 5: pantalla «Subir a GitHub» con el repositorio y el mensaje]*
+![Menú al mantener presionada la traza](img/menu_traza.jpg)
+<img src="img/token_github.jpg" alt="Configuración del usuario y token de GitHub en OSMTracker" width="320">
 
 ---
 
@@ -149,7 +150,9 @@ Lo que puede hacer en el mapa:
 | **«¿Qué mostrar?»** | Marque o desmarque tipos de puntos (por ejemplo, ver solo obstáculos). |
 | **Botón de capas (arriba a la derecha)** | Cambiar entre mapa y foto satelital. |
 
-📷 *[Captura 6: el mapa con puntos, recorridos y una foto abierta]*
+![Mapa con puntos y recorridos](img/mapa_general.jpg)
+
+![Ventana de información de un punto](img/mapa_popup.jpg)
 
 ---
 
