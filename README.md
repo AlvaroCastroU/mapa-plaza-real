@@ -33,13 +33,3 @@ OSMTracker (celular) ──«Subir a GitHub»──▶ .zip en la raíz del repo
 | `.github/workflows/procesar.yml` | Ejecuta el script en cada `push`, guarda los datos y publica el sitio en GitHub Pages. |
 | `config/categorias.json` | Categorías de botones (grupo, color y símbolo en el mapa). |
 | `GUIA_MAPEO.md` | Guía de mapeo para público general. |
-
-## Puesta en marcha (una sola vez)
-
-1. Crear el repositorio **público** `mapa-plaza-real` y subir estos archivos.
-2. **Settings → Pages → Build and deployment → Source: «GitHub Actions»**.
-3. **Settings → Actions → General → Workflow permissions: «Read and write permissions»**.
-4. **Settings → Collaborators**: agregar a cada integrante del grupo (para que pueda subir trazas desde OSMTracker).
-5. Pestaña **Actions** → «Procesar trazas y publicar mapa» → **Run workflow** (primera publicación).
-
-Probar localmente: `pip install -r requirements.txt && python procesar_gpx.py && python -m http.server`, luego abrir http://localhost:8000.
