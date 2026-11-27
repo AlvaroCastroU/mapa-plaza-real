@@ -1,4 +1,494 @@
 {
  "type": "FeatureCollection",
- "features": []
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.204748,
+     10.0108887
+    ]
+   },
+   "properties": {
+    "categoria": "Obstáculo",
+    "grupo": "Accesibilidad",
+    "color": "#d1242f",
+    "fecha": "2026-11-27T16:24:31Z",
+    "traza": "2026-11-27_10-24-25",
+    "autor": "AlvaroCastroU",
+    "fotos": [],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2047631,
+     10.010901
+    ]
+   },
+   "properties": {
+    "categoria": "Acera buena",
+    "grupo": "Accesibilidad",
+    "color": "#1a7f37",
+    "fecha": "2026-11-27T16:24:48Z",
+    "traza": "2026-11-27_10-24-25",
+    "autor": "AlvaroCastroU",
+    "fotos": [
+     "datos/media/2026-11-27_10-24-25/2026-11-27_10-24-40.jpg"
+    ],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2047138,
+     10.0107898
+    ]
+   },
+   "properties": {
+    "categoria": "Ruido excesivo",
+    "grupo": "Percepción",
+    "color": "#953800",
+    "fecha": "2026-11-27T16:25:05Z",
+    "traza": "2026-11-27_10-24-25",
+    "autor": "AlvaroCastroU",
+    "fotos": [],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2047231,
+     10.0107123
+    ]
+   },
+   "properties": {
+    "categoria": "Banca",
+    "grupo": "Mobiliario urbano",
+    "color": "#8a5a00",
+    "fecha": "2026-11-27T16:25:29Z",
+    "traza": "2026-11-27_10-24-25",
+    "autor": "AlvaroCastroU",
+    "fotos": [],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2047385,
+     10.0107021
+    ]
+   },
+   "properties": {
+    "categoria": "Banca",
+    "grupo": "Mobiliario urbano",
+    "color": "#8a5a00",
+    "fecha": "2026-11-27T16:25:34Z",
+    "traza": "2026-11-27_10-24-25",
+    "autor": "AlvaroCastroU",
+    "fotos": [],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2047493,
+     10.0106919
+    ]
+   },
+   "properties": {
+    "categoria": "Banca",
+    "grupo": "Mobiliario urbano",
+    "color": "#8a5a00",
+    "fecha": "2026-11-27T16:25:38Z",
+    "traza": "2026-11-27_10-24-25",
+    "autor": "AlvaroCastroU",
+    "fotos": [],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2047649,
+     10.0106803
+    ]
+   },
+   "properties": {
+    "categoria": "Banca",
+    "grupo": "Mobiliario urbano",
+    "color": "#8a5a00",
+    "fecha": "2026-11-27T16:25:41Z",
+    "traza": "2026-11-27_10-24-25",
+    "autor": "AlvaroCastroU",
+    "fotos": [],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2047808,
+     10.0106684
+    ]
+   },
+   "properties": {
+    "categoria": "Banca",
+    "grupo": "Mobiliario urbano",
+    "color": "#8a5a00",
+    "fecha": "2026-11-27T16:25:45Z",
+    "traza": "2026-11-27_10-24-25",
+    "autor": "AlvaroCastroU",
+    "fotos": [],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2048018,
+     10.010654
+    ]
+   },
+   "properties": {
+    "categoria": "Banca",
+    "grupo": "Mobiliario urbano",
+    "color": "#8a5a00",
+    "fecha": "2026-11-27T16:25:49Z",
+    "traza": "2026-11-27_10-24-25",
+    "autor": "AlvaroCastroU",
+    "fotos": [],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2048578,
+     10.0106298
+    ]
+   },
+   "properties": {
+    "categoria": "Acera buena",
+    "grupo": "Accesibilidad",
+    "color": "#1a7f37",
+    "fecha": "2026-11-27T16:25:56Z",
+    "traza": "2026-11-27_10-24-25",
+    "autor": "AlvaroCastroU",
+    "fotos": [],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2049163,
+     10.010601
+    ]
+   },
+   "properties": {
+    "categoria": "Lugar agradable",
+    "grupo": "Percepción",
+    "color": "#bf3989",
+    "fecha": "2026-11-27T16:26:03Z",
+    "traza": "2026-11-27_10-24-25",
+    "autor": "AlvaroCastroU",
+    "fotos": [],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2049792,
+     10.0105925
+    ]
+   },
+   "properties": {
+    "categoria": "Banca",
+    "grupo": "Mobiliario urbano",
+    "color": "#8a5a00",
+    "fecha": "2026-11-27T16:26:11Z",
+    "traza": "2026-11-27_10-24-25",
+    "autor": "AlvaroCastroU",
+    "fotos": [],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2050387,
+     10.0105534
+    ]
+   },
+   "properties": {
+    "categoria": "Banca",
+    "grupo": "Mobiliario urbano",
+    "color": "#8a5a00",
+    "fecha": "2026-11-27T16:26:20Z",
+    "traza": "2026-11-27_10-24-25",
+    "autor": "AlvaroCastroU",
+    "fotos": [],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2050577,
+     10.0105415
+    ]
+   },
+   "properties": {
+    "categoria": "Banca",
+    "grupo": "Mobiliario urbano",
+    "color": "#8a5a00",
+    "fecha": "2026-11-27T16:26:23Z",
+    "traza": "2026-11-27_10-24-25",
+    "autor": "AlvaroCastroU",
+    "fotos": [],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2051122,
+     10.0105348
+    ]
+   },
+   "properties": {
+    "categoria": "Banca",
+    "grupo": "Mobiliario urbano",
+    "color": "#8a5a00",
+    "fecha": "2026-11-27T16:26:27Z",
+    "traza": "2026-11-27_10-24-25",
+    "autor": "AlvaroCastroU",
+    "fotos": [],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2051734,
+     10.0104905
+    ]
+   },
+   "properties": {
+    "categoria": "Árbol",
+    "grupo": "Mobiliario urbano",
+    "color": "#116329",
+    "fecha": "2026-11-27T16:26:49Z",
+    "traza": "2026-11-27_10-24-25",
+    "autor": "AlvaroCastroU",
+    "fotos": [
+     "datos/media/2026-11-27_10-24-25/2026-11-27_10-26-39.jpg"
+    ],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2051773,
+     10.0104896
+    ]
+   },
+   "properties": {
+    "categoria": "Obstáculo",
+    "grupo": "Accesibilidad",
+    "color": "#d1242f",
+    "fecha": "2026-11-27T16:26:51Z",
+    "traza": "2026-11-27_10-24-25",
+    "autor": "AlvaroCastroU",
+    "fotos": [],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2051856,
+     10.0104432
+    ]
+   },
+   "properties": {
+    "categoria": "Árbol",
+    "grupo": "Mobiliario urbano",
+    "color": "#116329",
+    "fecha": "2026-11-27T16:27:01Z",
+    "traza": "2026-11-27_10-24-25",
+    "autor": "AlvaroCastroU",
+    "fotos": [],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.20519,
+     10.0104429
+    ]
+   },
+   "properties": {
+    "categoria": "Sombra",
+    "grupo": "Mobiliario urbano",
+    "color": "#2da44e",
+    "fecha": "2026-11-27T16:27:02Z",
+    "traza": "2026-11-27_10-24-25",
+    "autor": "AlvaroCastroU",
+    "fotos": [],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2047044,
+     10.0111273
+    ]
+   },
+   "properties": {
+    "categoria": "Escaleras",
+    "grupo": "Accesibilidad",
+    "color": "#d29922",
+    "fecha": "2026-11-27T16:28:46Z",
+    "traza": "2026-11-27_10-28-27",
+    "autor": "AlvaroCastroU",
+    "fotos": [
+     "datos/media/2026-11-27_10-28-27/2026-11-27_10-28-45.jpg"
+    ],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2050819,
+     10.0114445
+    ]
+   },
+   "properties": {
+    "categoria": "Me siento seguro",
+    "grupo": "Percepción",
+    "color": "#8250df",
+    "fecha": "2026-11-27T16:29:52Z",
+    "traza": "2026-11-27_10-28-27",
+    "autor": "AlvaroCastroU",
+    "fotos": [],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2052714,
+     10.0115829
+    ]
+   },
+   "properties": {
+    "categoria": "Escaleras",
+    "grupo": "Accesibilidad",
+    "color": "#d29922",
+    "fecha": "2026-11-27T16:30:24Z",
+    "traza": "2026-11-27_10-28-27",
+    "autor": "AlvaroCastroU",
+    "fotos": [],
+    "audios": [],
+    "notas": []
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -84.2052785,
+     10.0115819
+    ]
+   },
+   "properties": {
+    "categoria": "Escaleras",
+    "grupo": "Accesibilidad",
+    "color": "#d29922",
+    "fecha": "2026-11-27T16:30:33Z",
+    "traza": "2026-11-27_10-28-27",
+    "autor": "AlvaroCastroU",
+    "fotos": [],
+    "audios": [],
+    "notas": []
+   }
+  }
+ ]
 }

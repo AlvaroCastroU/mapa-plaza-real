@@ -1,10 +1,49 @@
 {
- "actualizado": "2026-11-17T18:55:52Z",
- "total_trazas": 0,
- "total_puntos": 0,
- "total_fotos": 0,
+ "actualizado": "2026-11-27T17:04:05Z",
+ "total_trazas": 2,
+ "total_puntos": 23,
+ "total_fotos": 3,
  "total_audios": 0,
- "personas": [],
- "por_categoria": {},
- "trazas": []
+ "personas": [
+  "AlvaroCastroU"
+ ],
+ "por_categoria": {
+  "Banca": 10,
+  "Escaleras": 3,
+  "Obstáculo": 2,
+  "Acera buena": 2,
+  "Árbol": 2,
+  "Ruido excesivo": 1,
+  "Lugar agradable": 1,
+  "Sombra": 1,
+  "Me siento seguro": 1
+ },
+ "trazas": [
+  {
+   "id": "2026-11-27_10-28-27",
+   "archivo": "2026-11-27_10-28-27.zip",
+   "nombre": "Trazado con OSMTracker para Android™",
+   "autor": "AlvaroCastroU",
+   "inicio": "2026-11-27T16:28:31Z",
+   "fin": "2026-11-27T16:30:35Z",
+   "largo_m": 110.4,
+   "puntos": 4,
+   "fotos": 1,
+   "audios": 0,
+   "gpx": "datos/gpx/2026-11-27_10-28-27.gpx"
+  },
+  {
+   "id": "2026-11-27_10-24-25",
+   "archivo": "2026-11-27_10-24-25.zip",
+   "nombre": "Trazado con OSMTracker para Android™",
+   "autor": "AlvaroCastroU",
+   "inicio": "2026-11-27T16:24:31Z",
+   "fin": "2026-11-27T16:27:05Z",
+   "largo_m": 140.5,
+   "puntos": 19,
+   "fotos": 2,
+   "audios": 0,
+   "gpx": "datos/gpx/2026-11-27_10-24-25.gpx"
+  }
+ ]
 }
